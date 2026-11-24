@@ -1,6 +1,6 @@
 ---
 title: Villaricos
 url: /villaricos/
-latitude: 37.247
-longitude: -1.773
+latitude: 37.249
+longitude: -1.771
 ---
